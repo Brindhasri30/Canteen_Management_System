@@ -1,0 +1,6 @@
+{
+  "appId": "com.ngp.mealstream",
+  "appName": "MealStream",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
